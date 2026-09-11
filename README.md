@@ -50,10 +50,7 @@ I'm a talkative, self-taught **Full Stack Web Developer & Designer** passionate 
 <!--START_SECTION:waka-->
 
 ```txt
-Dart     2 hrs 54 mins         ████████████████████████▒   96.91 %
-XML      2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.47 %
-Kotlin   2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.19 %
-YAML     0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
