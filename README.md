@@ -50,11 +50,9 @@ I'm a talkative, self-taught **Full Stack Web Developer & Designer** passionate 
 <!--START_SECTION:waka-->
 
 ```txt
-Dart         8 mins                ███████████▒░░░░░░░░░░░░░   45.24 %
-Markdown     7 mins                █████████▒░░░░░░░░░░░░░░░   37.19 %
-TypeScript   2 mins                ███░░░░░░░░░░░░░░░░░░░░░░   11.61 %
-SCSS         1 min                 █▒░░░░░░░░░░░░░░░░░░░░░░░   05.88 %
-YAML         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 %
+Markdown     5 mins                ███████████████▓░░░░░░░░░   62.52 %
+TypeScript   2 mins                ██████▒░░░░░░░░░░░░░░░░░░   24.88 %
+SCSS         1 min                 ███░░░░░░░░░░░░░░░░░░░░░░   12.60 %
 ```
 
 <!--END_SECTION:waka-->
