@@ -47,12 +47,4 @@ I'm a talkative, self-taught **Full Stack Web Developer & Designer** passionate 
 
 ---
 
-<!--START_SECTION:waka-->
-
-```txt
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
-
 Feel free to reach out or check out my projects. Let’s make something awesome. 
